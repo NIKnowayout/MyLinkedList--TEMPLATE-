@@ -1,0 +1,3 @@
+/home/nikita/C++/Containers/list/build/CMakeFiles/MyList.dir
+/home/nikita/C++/Containers/list/build/CMakeFiles/edit_cache.dir
+/home/nikita/C++/Containers/list/build/CMakeFiles/rebuild_cache.dir
